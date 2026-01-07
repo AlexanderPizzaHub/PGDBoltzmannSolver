@@ -1,0 +1,7 @@
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/BoltzmannPGD.dir
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/edit_cache.dir
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/rebuild_cache.dir
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/list_install_components.dir
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/install.dir
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/install/local.dir
+/Users/dual/Documents/projects/Phd25/DGSolvers/BoltzmannPGD/build/CMakeFiles/install/strip.dir

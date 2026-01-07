@@ -1,0 +1,25 @@
+Mesh:
+  file: "../mesh/squared.msh"
+
+SpatioAngularSolver:
+  N_theta: 8 # assert theta is in [0, 2pi]
+  FEM_order: 1
+  max_iter: 1
+  tol: 1e-6
+
+VelocitySolver:
+  N_vr: 10
+  N_vz: 10
+  vr_min: 0.0
+  vr_max: 5.0
+  vz_min: -5.0
+  vz_max: 5.0
+
+BoltzmannPGD:
+  max_modes: 20
+  tol_residual: 1e-6
+  max_iter_per_mode: 100
+
+
+PhysicalParam:
+  delta: 0.1 
